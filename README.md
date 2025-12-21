@@ -24,15 +24,19 @@ This application provides a modern graphical interface (GUI) for the classic Cae
 
 * **Java Development Kit (JDK):** Ensure Java is installed on your system.
 
-### Installation
+*Installation*
+You can download and run this tool directly from GitHub:
 
-1. Download the source code `CaesarCipherPro.java`.
-2. (Optional) Place a transparent PNG image named `cipher_logo.png` in the same folder to see the custom logo.
-3. Compile the code:
+```Bash
 
-```bash
+# 1. Clone the repository
+git clone https://github.com/FrhnIsml/Caesar-Cipher-Pro.git
+
+# 2. Navigate to the project folder
+cd Caesar-Cipher-Pro
+
+# 3. Compile the code
 javac CaesarCipherPro.java
-
 ```
 
 ### Usage
@@ -79,5 +83,6 @@ Farhan Ismail
 
 
 This project is open source and free to use.
+
 
 
