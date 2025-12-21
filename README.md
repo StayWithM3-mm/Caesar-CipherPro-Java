@@ -87,8 +87,12 @@ Farhan Ismail
 
 ## 📄 License
 
+[![License: GPL v3](https://img.shields.io/badge/License-GPLv3-blue.svg)](https://www.gnu.org/licenses/gpl-3.0)
 
-This project is open source and free to use.
+This project is licensed under the **GNU General Public License v3.0 (GPLv3)**.
+
+You are free to use, study, and modify this code for educational purposes. However, if you distribute any modifications, they must also be open-source under the same license.
+
 
 
 
