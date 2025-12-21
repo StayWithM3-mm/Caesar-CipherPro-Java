@@ -30,10 +30,10 @@ You can download and run this tool directly from GitHub:
 ```Bash
 
 # 1. Clone the repository
-git clone https://github.com/FrhnIsml/Caesar-Cipher-Pro.git
+git clone https://github.com/FrhnIsml/Caesar-CipherPro-Java.git
 
 # 2. Navigate to the project folder
-cd Caesar-Cipher-Pro
+cd Caesar-CipherPro-Java
 
 # 3. Compile the code
 javac CaesarCipherPro.java
@@ -83,6 +83,7 @@ Farhan Ismail
 
 
 This project is open source and free to use.
+
 
 
 
