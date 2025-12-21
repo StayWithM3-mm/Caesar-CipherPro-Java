@@ -24,6 +24,12 @@ This application provides a modern graphical interface (GUI) for the classic Cae
 
 * **Java Development Kit (JDK):** Ensure Java is installed on your system.
 
+*For Linux*
+```Bash
+sudo apt update
+sudo apt install default-jdk
+```
+
 *Installation*
 You can download and run this tool directly from GitHub:
 
@@ -83,6 +89,7 @@ Farhan Ismail
 
 
 This project is open source and free to use.
+
 
 
 
